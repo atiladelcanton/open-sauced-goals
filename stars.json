@@ -1,15 +1,15 @@
 [
   {
     "full_name": "Th3-Anime/Th3-Anime",
-    "stargazers_count": 226,
+    "stargazers_count": 225,
     "open_issues_count": 11,
     "forks_count": 7
   },
   {
     "full_name": "shufo/vscode-blade-formatter",
-    "stargazers_count": 5274,
+    "stargazers_count": 5276,
     "open_issues_count": 12,
-    "forks_count": 44
+    "forks_count": 43
   },
   {
     "full_name": "gabrielrcosta1/laravel-schema",
@@ -93,7 +93,7 @@
     "full_name": "Power-Components/livewire-powergrid",
     "stargazers_count": 1702,
     "open_issues_count": 0,
-    "forks_count": 246
+    "forks_count": 245
   },
   {
     "full_name": "gadfly361/flutter_test_cookbook",
@@ -153,7 +153,7 @@
     "full_name": "robsonvleite/router",
     "stargazers_count": 179,
     "open_issues_count": 8,
-    "forks_count": 45
+    "forks_count": 44
   },
   {
     "full_name": "atiladelcanton/ZenTicket",
@@ -175,8 +175,8 @@
   },
   {
     "full_name": "OAI/OpenAPI-Specification",
-    "stargazers_count": 31352,
-    "open_issues_count": 88,
+    "stargazers_count": 31356,
+    "open_issues_count": 83,
     "forks_count": 9140
   }
 ]
