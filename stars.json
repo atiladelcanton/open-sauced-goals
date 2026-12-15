@@ -1,14 +1,14 @@
 [
   {
     "full_name": "Th3-Anime/Th3-Anime",
-    "stargazers_count": 225,
-    "open_issues_count": 11,
-    "forks_count": 7
+    "stargazers_count": 226,
+    "open_issues_count": 12,
+    "forks_count": 8
   },
   {
     "full_name": "shufo/vscode-blade-formatter",
-    "stargazers_count": 5276,
-    "open_issues_count": 12,
+    "stargazers_count": 5278,
+    "open_issues_count": 13,
     "forks_count": 43
   },
   {
@@ -19,9 +19,9 @@
   },
   {
     "full_name": "CharrafiMed/global-search-modal",
-    "stargazers_count": 171,
+    "stargazers_count": 172,
     "open_issues_count": 5,
-    "forks_count": 38
+    "forks_count": 39
   },
   {
     "full_name": "suissa/microfrontends-next-api",
@@ -31,7 +31,7 @@
   },
   {
     "full_name": "amir9480/vscode-laravel-extra-intellisense",
-    "stargazers_count": 4234,
+    "stargazers_count": 4232,
     "open_issues_count": 46,
     "forks_count": 59
   },
@@ -51,7 +51,7 @@
     "full_name": "matheusbattisti/curso_angular_yt",
     "stargazers_count": 222,
     "open_issues_count": 2,
-    "forks_count": 93
+    "forks_count": 92
   },
   {
     "full_name": "Fernanda-Kipper/auth-api",
@@ -91,7 +91,7 @@
   },
   {
     "full_name": "Power-Components/livewire-powergrid",
-    "stargazers_count": 1702,
+    "stargazers_count": 1703,
     "open_issues_count": 0,
     "forks_count": 245
   },
@@ -153,7 +153,7 @@
     "full_name": "robsonvleite/router",
     "stargazers_count": 179,
     "open_issues_count": 8,
-    "forks_count": 44
+    "forks_count": 45
   },
   {
     "full_name": "atiladelcanton/ZenTicket",
@@ -175,8 +175,8 @@
   },
   {
     "full_name": "OAI/OpenAPI-Specification",
-    "stargazers_count": 31356,
-    "open_issues_count": 83,
-    "forks_count": 9140
+    "stargazers_count": 31359,
+    "open_issues_count": 86,
+    "forks_count": 9137
   }
 ]
